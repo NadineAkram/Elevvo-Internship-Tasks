@@ -1,0 +1,27 @@
+[
+    {
+        "amount": 250,
+        "category": "Food",
+        "date": "2026-12-13"
+    },
+    {
+        "amount": 100,
+        "category": "Transport",
+        "date": "2026-12-12"
+    },
+    {
+        "amount": 250.0,
+        "category": "Food",
+        "date": "2026-12-13"
+    },
+    {
+        "amount": 100.0,
+        "category": "school",
+        "date": "2023-12-13"
+    },
+    {
+        "amount": 230.0,
+        "category": "School",
+        "date": "2026-12-12"
+    }
+]
